@@ -1,7 +1,7 @@
 # Machine learning techniques for early detection and risk assessment of Heart disease
 
 ## Overview
-This project analyzes the risk level of heart disease using machine learning techniques.
+This project analyzes the risk level of heart disease using ML and deep learning model.
 
 ## Tools & Technologies
 Python
